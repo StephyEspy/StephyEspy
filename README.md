@@ -4,21 +4,21 @@
 
 I'm a software engineer and UC Davis Computer Science graduate building reliable, user-centered software — from backend services and enterprise integrations to web and mobile applications.
 
-<a href="https://www.linkedin.com/in/stephanie-espinoza-gutierrez"><img src="linkedin-icon.png" alt="LinkedIn" width="22" height="22" align="absmiddle"> <strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="https://github.com/StephyEspy">Personal GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/StephyEspy2">Professional GitHub history</a>
+<a href="https://www.linkedin.com/in/stephanie-espinoza-gutierrez"><img src="linkedin-icon.png" alt="LinkedIn" width="22" height="22" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/stephanie-espinoza-gutierrez"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="https://github.com/StephyEspy">Personal GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/StephyEspy2">Professional GitHub history</a>
 
-## `Engineering experience`
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-experience-dark.png"><img src="heading-experience-light.png" alt="Engineering experience" width="345" height="43"></picture></h2>
 
-<a href="https://revedge.ai/"><img src="revedge-icon.png" alt="RevEdge logo" width="32" height="32" align="absmiddle"> <strong>RevEdge.ai</strong></a> · Software Engineer · 2026
+<a href="https://revedge.ai/"><img src="revedge-logo.jpg" alt="RevEdge logo" width="42" height="42" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;&nbsp;<strong><a href="https://revedge.ai/">RevEdge.ai</a></strong> · Software Engineer · 2026
 
 Worked across a production SaaS platform, contributing to full-stack development, enterprise integrations, backend systems, authentication, testing, and application reliability.
 
-`TypeScript` · `React` · `Node.js` · `React Native` · `PostgreSQL` · `CI/CD`
+*TypeScript · React · Node.js · React Native · PostgreSQL · CI/CD*
 
 💼 **End of an Era** · Software Engineering Intern
 
 Contributed to an estate-planning platform, developing guided workflows, progress persistence, and resumable user experiences.
 
-## `Selected projects`
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-projects-dark.png"><img src="heading-projects-light.png" alt="Selected projects" width="264" height="43"></picture></h2>
 
 Completed academic, collaborative, and independent projects.
 
@@ -28,13 +28,13 @@ Completed academic, collaborative, and independent projects.
       <strong><a href="https://github.com/Itinera-AI/llm-trip-planner">✈️ Itinera — AI Travel Planner ↗</a></strong><br>
       <sub>AI / FULL-STACK · Collaborative</sub><br><br>
       Multi-agent trip planning with conversational constraints, itinerary generation, and an interactive map.<br><br>
-      <code>Next.js</code> <code>FastAPI</code> <code>Redis</code> <code>Gemini API</code>
+      <em>Next.js · FastAPI · Redis · Gemini API</em>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/StephyEspy/15-Puzzle-Astar">🧩 15-Puzzle Solver ↗</a></strong><br>
       <sub>ALGORITHMS · Independent</sub><br><br>
       A* search implementation comparing heuristic strategies on the classic sliding-tile puzzle.<br><br>
-      <code>Python</code> <code>Search</code> <code>Heuristics</code>
+      <em>Python · Search · Heuristics</em>
     </td>
   </tr>
   <tr>
@@ -42,28 +42,30 @@ Completed academic, collaborative, and independent projects.
       <strong><a href="https://github.com/StephyEspy/emotion-emoji-classifier">🙂 Emotion-to-Emoji Classifier ↗</a></strong><br>
       <sub>MACHINE LEARNING · Computer vision</sub><br><br>
       A facial-expression classification pipeline using transfer learning to map emotions to emoji categories.<br><br>
-      <code>Python</code> <code>PyTorch</code> <code>ResNet18</code>
+      <em>Python · PyTorch · ResNet18</em>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/StephyEspy/AI-Art-Image-Classifier">🎨 AI Art Image Classifier ↗</a></strong><br>
       <sub>MACHINE LEARNING · Collaborative</sub><br><br>
       An image classification project exploring the distinction between AI-generated and human-created art.<br><br>
-      <code>Python</code> <code>Deep learning</code> <code>Transfer learning</code>
+      <em>Python · Deep learning · Transfer learning</em>
     </td>
   </tr>
 </table>
 
 📝 **Research & writing:** [AI research blog](https://github.com/StephyEspy/uwp-ai-blog) — a self-built technical writing and research site. [Read the blog ↗](https://StephyEspy.github.io/uwp-ai-blog/)
 
-## `Community work`
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-community-dark.png"><img src="heading-community-light.png" alt="Community work" width="276" height="43"></picture></h2>
 
-<a href="https://github.com/skegalini/delano-mosque"><img src="mosque-icon.png" alt="Abu Bakr Al-Siddiq Mosque logo" width="36" height="36" align="absmiddle"> <strong>Abu Bakr Al-Siddiq Mosque website ↗</strong></a> · Delano, California
+<a href="https://delanomosque.org/"><img src="mosque-logo.jpg" alt="Abu Bakr Al-Siddiq Mosque official logo" width="84" height="84" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;&nbsp;<strong>Abu Bakr Al-Siddiq Mosque website</strong> · Delano, California
+
+[delanomosque.org ↗](https://delanomosque.org/) · [Source repository ↗](https://github.com/skegalini/delano-mosque)
 
 A community-focused website designed to make mosque information, resources, and programs more accessible. Built with a mobile-first, multilingual frontend and hosted through Cloudflare.
 
-`React` · `TypeScript` · `Vite` · `Tailwind CSS` · `i18next` · `Cloudflare`
+*React · TypeScript · Vite · Tailwind CSS · i18next · Cloudflare*
 
-## `Contribution history`
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-contributions-dark.png"><img src="heading-contributions-light.png" alt="Contribution history" width="316" height="43"></picture></h2>
 
 My school and personal projects live on **StephyEspy**. During my time at RevEdge, I used a separate professional account, **StephyEspy2**.
 
@@ -75,7 +77,7 @@ My school and personal projects live on **StephyEspy**. During my time at RevEdg
 
 <sub>This snapshot visualizes the publicly visible contribution levels from each account separately, including anonymized private contributions where available. It is not a merged native GitHub graph and does not disclose private repository names or code.</sub>
 
-## `Technical toolkit`
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-toolkit-dark.png"><img src="heading-toolkit-light.png" alt="Technical toolkit" width="265" height="43"></picture></h2>
 
 | Area | Technologies |
 | --- | --- |
