@@ -14,7 +14,7 @@ Worked across a production SaaS platform, contributing to full-stack development
 
 *TypeScript · React · Node.js · React Native · PostgreSQL · CI/CD*
 
-💼 **End of an Era** · Software Engineering Intern
+<a href="https://www.endofanera.ai/"><img src="end-of-an-era-logo.png" alt="End of an Era logo" width="42" height="42" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;&nbsp;<strong><a href="https://www.endofanera.ai/">End of an Era</a></strong> · Software Engineering Intern
 
 Contributed to an estate-planning platform, developing guided workflows, progress persistence, and resumable user experiences.
 
