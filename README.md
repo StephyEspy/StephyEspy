@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.png" alt="Stephanie Espinoza Gutierrez — Software Engineer, full-stack systems; UC Davis B.S. Computer Science, 2026" width="100%">
+  <img src="profile-banner-tile.png" alt="Stephanie Espinoza Gutierrez — Software Engineer, full-stack systems; UC Davis B.S. Computer Science, 2026" width="100%">
 </p>
 
 I'm a software engineer and UC Davis Computer Science graduate building reliable, user-centered software — from backend services and enterprise integrations to web and mobile applications.
@@ -70,7 +70,7 @@ A community-focused website designed to make mosque information, resources, and 
 My school and personal projects live on **StephyEspy**. During my time at RevEdge, I used a separate professional account, **StephyEspy2**.
 
 <p align="center">
-  <img src="contributions-2026.png" alt="2026 public GitHub contribution calendars: personal and academic account activity in lavender, former professional account activity in teal. Snapshot on December 22, 2026." width="100%">
+  <img src="contributions-2026-formal.png" alt="2026 public GitHub contribution calendars: personal and academic account activity in lavender, former professional account activity in teal. Snapshot on December 22, 2026." width="100%">
 </p>
 
 [Personal activity ↗](https://github.com/StephyEspy?tab=overview&from=2026-01-01&to=2026-12-31) · [Professional activity ↗](https://github.com/StephyEspy2?tab=overview&from=2026-01-01&to=2026-12-31)
