@@ -1,90 +1,87 @@
-## Hi, I'm Stephanie! 🦧  
-**UC Davis CS • SWE Intern • AI + Full-Stack**
+<p align="center">
+  <img src="profile-banner.png" alt="Stephanie Espinoza Gutierrez — Software Engineer, full-stack systems; UC Davis B.S. Computer Science, 2026" width="100%">
+</p>
 
-I'm a Computer Science student at **UC Davis** building AI-assisted planning tools and full-stack applications.
+I'm a software engineer and UC Davis Computer Science graduate building reliable, user-centered software — from backend services and enterprise integrations to web and mobile applications.
 
-Currently:
-- Software Engineering Intern @ End of an Era
-- Contributing engineer @ Itinera-AI, a multi-agent AI trip planner
-- Working with **Next.js, FastAPI, Redis, TypeScript, and Maps APIs**
+[LinkedIn](https://www.linkedin.com/in/stephanie-espinoza-gutierrez) · [Personal GitHub](https://github.com/StephyEspy) · [Professional GitHub history](https://github.com/StephyEspy2)
 
----
+## Engineering experience
 
-## 🚀 Projects
+**RevEdge.ai** · Software Engineer · 2026
 
-### Itinera — AI Trip Planner
-Contributor to a multi-agent trip planning system developed under the [Itinera-AI organization](https://github.com/Itinera-AI)
+Worked across a production SaaS platform, contributing to full-stack development, enterprise integrations, backend systems, authentication, testing, and application reliability.
 
-Tech:
-Next.js • FastAPI • Redis • Google Maps • Gemini API
+`TypeScript` · `React` · `Node.js` · `React Native` · `PostgreSQL` · `CI/CD`
 
-Features:
-- multi-turn constraint collection
-- category-based activity suggestions
-- itinerary generation pipeline
-- interactive planning UI with map integration
+**End of an Era** · Software Engineering Intern
 
+Contributed to an estate-planning platform, developing guided workflows, progress persistence, and resumable user experiences.
 
-### End of an Era — Estate Planning Platform
-Workflow-driven estate planning application with resumable progress tracking and guided dashboards.
+## Selected projects
 
-Worked on:
-- resume-in-progress flow system
-- completion gating architecture
-- dashboard progression logic
-- KB article integration framework
-- session persistence improvements
+Completed academic, collaborative, and independent projects.
 
-### Ontrax — Profile Identity & Settings Architecture
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Itinera-AI/llm-trip-planner">Itinera — AI Travel Planner ↗</a></strong><br>
+      <sub>AI / FULL-STACK · Collaborative</sub><br><br>
+      Multi-agent trip planning with conversational constraints, itinerary generation, and an interactive map.<br><br>
+      <code>Next.js</code> <code>FastAPI</code> <code>Redis</code> <code>Gemini API</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/StephyEspy/15-Puzzle-Astar">15-Puzzle Solver ↗</a></strong><br>
+      <sub>ALGORITHMS · Independent</sub><br><br>
+      A* search implementation comparing heuristic strategies on the classic sliding-tile puzzle.<br><br>
+      <code>Python</code> <code>Search</code> <code>Heuristics</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/StephyEspy/emotion-emoji-classifier">Emotion-to-Emoji Classifier ↗</a></strong><br>
+      <sub>MACHINE LEARNING · Computer vision</sub><br><br>
+      A facial-expression classification pipeline using transfer learning to map emotions to emoji categories.<br><br>
+      <code>Python</code> <code>PyTorch</code> <code>ResNet18</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/StephyEspy/AI-Art-Image-Classifier">AI Art Image Classifier ↗</a></strong><br>
+      <sub>MACHINE LEARNING · Collaborative</sub><br><br>
+      An image classification project exploring the distinction between AI-generated and human-created art.<br><br>
+      <code>Python</code> <code>Deep learning</code> <code>Transfer learning</code>
+    </td>
+  </tr>
+</table>
 
-Contributed to modular profile identity infrastructure for the **Ontrax** web application under [@ZenithTech-org](https://github.com/ZenithTech-org) in collaboration with [Rafi Biswas](https://github.com/Rafi017).
+**Research & writing:** [AI research blog](https://github.com/StephyEspy/uwp-ai-blog) — a self-built technical writing and research site. [Read the blog ↗](https://StephyEspy.github.io/uwp-ai-blog/)
 
-Tech:
-Next.js • Supabase • PostgreSQL • TypeScript • Tailwind
+## Community work
 
-Highlights:
-- implemented preset avatar storage architecture using public bucket keys
-- centralized profile identity state across navbar + settings pages
-- modularized avatar selector into reusable primitives
-- established single-source-of-truth avatar assignment flow
+**[Abu Bakr Al-Siddiq Mosque website ↗](https://github.com/skegalini/delano-mosque)** · Delano, California
 
+A community-focused website designed to make mosque information, resources, and programs more accessible. Built with a mobile-first, multilingual frontend and hosted through Cloudflare.
 
----
+`React` · `TypeScript` · `Vite` · `Tailwind CSS` · `i18next` · `Cloudflare`
 
-## 🧠 Interests
+## Contribution history
 
-I'm especially interested in:
+My school and personal projects live on **StephyEspy**. During my time at RevEdge, I used a separate professional account, **StephyEspy2**.
 
-- AI-assisted UX
-- intelligent workflow systems
-- map-based interfaces
-- planning and decision-support tools
-- full-stack product engineering
+<p align="center">
+  <img src="contributions-2026.png" alt="2026 public GitHub contribution calendars: personal and academic account activity in lavender, former professional account activity in teal. Snapshot on December 22, 2026." width="100%">
+</p>
 
+[Personal activity ↗](https://github.com/StephyEspy?tab=overview&from=2026-01-01&to=2026-12-31) · [Professional activity ↗](https://github.com/StephyEspy2?tab=overview&from=2026-01-01&to=2026-12-31)
 
----
+<sub>This snapshot visualizes the publicly visible contribution levels from each account separately, including anonymized private contributions where available. It is not a merged native GitHub graph and does not disclose private repository names or code.</sub>
 
-## 🛠 Tech Stack
+## Technical toolkit
 
-Languages:
-TypeScript • Python • C++ • Go
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, SQL, C++ |
+| Frontend & mobile | React, Next.js, Vite, React Native, Expo, Tailwind CSS |
+| Backend & data | Node.js, Express, FastAPI, PostgreSQL, Redis |
+| Engineering | Git, automated testing, CI/CD, Docker, REST APIs |
 
-Frontend:
-Next.js • React • Tailwind
-
-Backend:
-FastAPI • Node • PostgreSQL • Redis
-
-Tools:
-Git • Docker • Terraform (intro) • Google Maps Platform
-
-
----
-
-## 📫 Connect With Me
-
-LinkedIn:
-www.linkedin.com/in/stephanie-espinoza-gutierrez
-
-GitHub:
-https://github.com/StephyEspy
+<!-- Add a Current projects section here when a new repository is ready to share. -->
