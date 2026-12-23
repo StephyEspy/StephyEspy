@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="profile-banner-tile.png" alt="Stephanie Espinoza Gutierrez — Software Engineer, full-stack systems; UC Davis B.S. Computer Science, 2026" width="100%">
+  <img src="profile-banner-classic.png" alt="Stephanie Espinoza Gutierrez — Software Engineer, full-stack systems; UC Davis B.S. Computer Science, 2026" width="100%">
 </p>
 
 I'm a software engineer and UC Davis Computer Science graduate building reliable, user-centered software — from backend services and enterprise integrations to web and mobile applications.
 
 <a href="https://www.linkedin.com/in/stephanie-espinoza-gutierrez"><img src="linkedin-icon.png" alt="LinkedIn" width="22" height="22" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/stephanie-espinoza-gutierrez"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="https://github.com/StephyEspy">Personal GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/StephyEspy2">Professional GitHub history</a>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-experience-dark.png"><img src="heading-experience-light.png" alt="Engineering experience" width="345" height="43"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-experience-dark-plain.png"><img src="heading-experience-light-plain.png" alt="Engineering experience" width="304" height="43"></picture></h2>
 
 <a href="https://revedge.ai/"><img src="revedge-logo.jpg" alt="RevEdge logo" width="42" height="42" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;&nbsp;<strong><a href="https://revedge.ai/">RevEdge.ai</a></strong> · Software Engineer · 2026
 
@@ -18,7 +18,7 @@ Worked across a production SaaS platform, contributing to full-stack development
 
 Contributed to an estate-planning platform, developing guided workflows, progress persistence, and resumable user experiences.
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-projects-dark.png"><img src="heading-projects-light.png" alt="Selected projects" width="264" height="43"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-projects-dark-plain.png"><img src="heading-projects-light-plain.png" alt="Selected projects" width="223" height="43"></picture></h2>
 
 Completed academic, collaborative, and independent projects.
 
@@ -55,7 +55,7 @@ Completed academic, collaborative, and independent projects.
 
 📝 **Research & writing:** [AI research blog](https://github.com/StephyEspy/uwp-ai-blog) — a self-built technical writing and research site. [Read the blog ↗](https://StephyEspy.github.io/uwp-ai-blog/)
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-community-dark.png"><img src="heading-community-light.png" alt="Community work" width="276" height="43"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-community-dark-plain.png"><img src="heading-community-light-plain.png" alt="Community work" width="235" height="43"></picture></h2>
 
 <a href="https://delanomosque.org/"><img src="mosque-logo.jpg" alt="Abu Bakr Al-Siddiq Mosque official logo" width="84" height="84" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;&nbsp;<strong>Abu Bakr Al-Siddiq Mosque website</strong> · Delano, California
 
@@ -65,7 +65,7 @@ A community-focused website designed to make mosque information, resources, and 
 
 *React · TypeScript · Vite · Tailwind CSS · i18next · Cloudflare*
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-contributions-dark.png"><img src="heading-contributions-light.png" alt="Contribution history" width="316" height="43"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-contributions-dark-plain.png"><img src="heading-contributions-light-plain.png" alt="Contribution history" width="275" height="43"></picture></h2>
 
 My school and personal projects live on **StephyEspy**. During my time at RevEdge, I used a separate professional account, **StephyEspy2**.
 
@@ -77,7 +77,7 @@ My school and personal projects live on **StephyEspy**. During my time at RevEdg
 
 <sub>This snapshot visualizes the publicly visible contribution levels from each account separately, including anonymized private contributions where available. It is not a merged native GitHub graph and does not disclose private repository names or code.</sub>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-toolkit-dark.png"><img src="heading-toolkit-light.png" alt="Technical toolkit" width="265" height="43"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="heading-toolkit-dark-plain.png"><img src="heading-toolkit-light-plain.png" alt="Technical toolkit" width="224" height="43"></picture></h2>
 
 | Area | Technologies |
 | --- | --- |
